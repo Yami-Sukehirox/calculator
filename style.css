@@ -1,0 +1,125 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+.calc {
+    width: 340px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.calc-title {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.display {
+    width: 100%;
+    min-height: 85px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 15px;
+    background: #111827;
+    color: #ffffff;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    font-size: 34px;
+    font-weight: 500;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+}
+
+.keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 60px;
+    border: none;
+    border-radius: 12px;
+    background: #374151;
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.15s ease;
+}
+
+button:hover {
+    background: #4b5563;
+}
+
+button:active {
+    transform: scale(0.94);
+}
+
+button:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+.clear {
+    background: #dc2626;
+}
+
+.clear:hover {
+    background: #ef4444;
+}
+
+.operator {
+    background: #2563eb;
+}
+
+.operator:hover {
+    background: #3b82f6;
+}
+
+.equals {
+    background: #16a34a;
+}
+
+.equals:hover {
+    background: #22c55e;
+}
+
+.w2 {
+    grid-column: span 2;
+}
+
+@media (max-width: 380px) {
+    .calc {
+        width: 90%;
+        padding: 18px;
+    }
+
+    button {
+        height: 55px;
+        font-size: 19px;
+    }
+
+    .display {
+        font-size: 28px;
+    }
+}
